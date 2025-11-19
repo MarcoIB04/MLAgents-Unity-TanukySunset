@@ -38,7 +38,6 @@ public class TanukiBit : MonoBehaviour
                 if(!EvilBit)
                 {
                     //Premiamos al agente por conseguir bits buenos
-                    other.GetComponentInParent<TanukiAgent>().AddRewardExternal(1f);
                     Destroy(gameObject);
                     if (PickUpEffect != null)
                         Instantiate(PickUpEffect, transform.position, transform.rotation);
@@ -47,7 +46,6 @@ public class TanukiBit : MonoBehaviour
                 else
                 {
                     //Castigamos al agente por conseguir bits malos
-                    other.GetComponentInParent<TanukiAgent>().AddRewardExternal(-1f);
                     Destroy(gameObject);
                     if (BadPickUpEffect != null)
                         Instantiate(BadPickUpEffect, transform.position, transform.rotation);

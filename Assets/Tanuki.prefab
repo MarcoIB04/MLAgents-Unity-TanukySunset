@@ -25139,6 +25139,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1241715693349155915}
   - component: {fileID: 1703457966798977650}
+  - component: {fileID: 2111529859207240071}
+  - component: {fileID: 4210479251656140970}
+  - component: {fileID: 225607311902923230}
   m_Layer: 0
   m_Name: Sensors
   m_TagString: Untagged
@@ -25173,22 +25176,106 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bb6b867a41448888c1cd4f99643ad71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent3D
-  m_SensorName: RayPerceptionSensor
+  m_SensorName: LongSensor
   m_DetectableTags: []
-  m_RaysPerDirection: 16
-  m_MaxRayDegrees: 110
+  m_RaysPerDirection: 8
+  m_MaxRayDegrees: 17.1
   m_SphereCastRadius: 0.5
-  m_RayLength: 50
+  m_RayLength: 60
   m_RayLayerMask:
     serializedVersion: 2
     m_Bits: 4294967291
   m_ObservationStacks: 16
   m_AlternatingRayOrder: 1
   m_UseBatchedRaycasts: 0
-  rayHitColor: {r: 1, g: 0, b: 0, a: 1}
-  rayMissColor: {r: 1, g: 1, b: 1, a: 1}
+  rayHitColor: {r: 0, g: 0, b: 1, a: 1}
+  rayMissColor: {r: 0, g: 1, b: 1, a: 1}
   m_StartVerticalOffset: 0
-  m_EndVerticalOffset: -4
+  m_EndVerticalOffset: -1.1
+--- !u!114 &2111529859207240071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090084503354365189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb6b867a41448888c1cd4f99643ad71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent3D
+  m_SensorName: MediumSensor
+  m_DetectableTags: []
+  m_RaysPerDirection: 8
+  m_MaxRayDegrees: 27.6
+  m_SphereCastRadius: 0.5
+  m_RayLength: 40
+  m_RayLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967291
+  m_ObservationStacks: 1
+  m_AlternatingRayOrder: 1
+  m_UseBatchedRaycasts: 0
+  rayHitColor: {r: 0.4, g: 0.2, b: 0.6, a: 1}
+  rayMissColor: {r: 1, g: 0, b: 1, a: 1}
+  m_StartVerticalOffset: 0
+  m_EndVerticalOffset: -1.5
+--- !u!114 &4210479251656140970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090084503354365189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb6b867a41448888c1cd4f99643ad71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent3D
+  m_SensorName: ShortSensor
+  m_DetectableTags: []
+  m_RaysPerDirection: 4
+  m_MaxRayDegrees: 50
+  m_SphereCastRadius: 0.5
+  m_RayLength: 20
+  m_RayLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967291
+  m_ObservationStacks: 1
+  m_AlternatingRayOrder: 1
+  m_UseBatchedRaycasts: 0
+  rayHitColor: {r: 1, g: 0, b: 0, a: 1}
+  rayMissColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  m_StartVerticalOffset: 0
+  m_EndVerticalOffset: -1.5
+--- !u!114 &225607311902923230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090084503354365189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb6b867a41448888c1cd4f99643ad71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent3D
+  m_SensorName: CompleteSensor
+  m_DetectableTags: []
+  m_RaysPerDirection: 8
+  m_MaxRayDegrees: 180
+  m_SphereCastRadius: 0.5
+  m_RayLength: 20
+  m_RayLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967291
+  m_ObservationStacks: 1
+  m_AlternatingRayOrder: 1
+  m_UseBatchedRaycasts: 0
+  rayHitColor: {r: 0.1333333, g: 0.5450981, b: 0.1333333, a: 1}
+  rayMissColor: {r: 0.4862745, g: 0.9882354, b: 0, a: 1}
+  m_StartVerticalOffset: 0
+  m_EndVerticalOffset: -0.7
 --- !u!1 &1090313788595667313
 GameObject:
   m_ObjectHideFlags: 0
@@ -185133,6 +185220,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   giro: 0
   drift: 0
+  vertical: 0
   agentControl: 1
   rb: {fileID: 1156022711660634807}
   unlockSpeedLimit: 0
@@ -185302,7 +185390,7 @@ MonoBehaviour:
     VectorObservationSize: 3
     NumStackedVectorObservations: 8
     m_ActionSpec:
-      m_NumContinuousActions: 1
+      m_NumContinuousActions: 2
       BranchSizes: 02000000
     VectorActionSize: 
     VectorActionDescriptions: []
@@ -185333,7 +185421,6 @@ MonoBehaviour:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
   MaxStep: 10000
-  accelImage: {fileID: 0}
 --- !u!114 &127787790870476025
 MonoBehaviour:
   m_ObjectHideFlags: 0

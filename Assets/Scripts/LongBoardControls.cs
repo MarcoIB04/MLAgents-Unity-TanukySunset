@@ -4,7 +4,8 @@ using UnityEngine;
 public class LongBoardControls : MonoBehaviour
 {
     public float giro;
-    public float drift;
+    public bool drift;
+    public float vertical;
     public bool agentControl = false;
 
     public Rigidbody rb;
@@ -105,14 +106,11 @@ public class LongBoardControls : MonoBehaviour
     private Vector3 _fVelocity;
     private Vector3 _rampVector;
 
-    public void SendGiro(float _giro)
+    public void SendActions(float _giro, bool _drift = false, float _vertical = 0f)
     {
         giro = _giro;
-    }
-
-    public void SendDrift(float _drift)
-    {
         drift = _drift;
+        vertical = _vertical;
     }
     
     private void Start()
@@ -185,7 +183,7 @@ public class LongBoardControls : MonoBehaviour
         _lStickInput = TakingInput ? new Vector2(RewindInput.Instance.GetAxisRaw(RewindInputActions.HORIZONTAL), RewindInput.Instance.GetAxisRaw(RewindInputActions.VERTICAL)) : Vector2.zero;
         if (agentControl)
         {
-            _lStickInput = TakingInput ? new Vector2(giro, RewindInput.Instance.GetAxisRaw(RewindInputActions.VERTICAL)) : Vector2.zero;
+            _lStickInput = TakingInput ? new Vector2(giro, vertical) : Vector2.zero;
         }
         switch (_lStickInput.y)
         {
@@ -228,7 +226,7 @@ public class LongBoardControls : MonoBehaviour
         bool driftInput = false;
         if (agentControl)
         {
-            driftInput = drift > 0.5f;
+            driftInput = drift;
         }
         else
         {
